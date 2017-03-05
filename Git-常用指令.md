@@ -1,35 +1,35 @@
 複製repository，打要複製的repository的url  
 
-git clone _https://github.com/joy6129/Demo.git_ 
+_git clone https://github.com/joy6129/Demo.git_
 
 列出目前自己本機的所有branch  
 
-git branch                    
+_git branch    _                
 
 切換branch  
 
-git checkout branchName
+_git checkout branchName_
 
 查看branch狀態  
 
-git status
+_git status_
 
 將檔案加入準備commit的清單中  
 
-git add .
+_git add ._
 
 將目前所在的branch commit到本機的master  
 
-git commit -m "註解"
+_git commit -m "註解"_
 
 將目前所在的branch推到遠端  
 
-git push
+_git push_
 
 更新目前所在的branch  
 
-git pull
+_git pull_
 
 查看遠端的所有更新  
 
-git fetch           
+_git fetch _          
