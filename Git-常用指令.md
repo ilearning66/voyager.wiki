@@ -6,7 +6,7 @@ _git clone https://github.com/joy6129/Demo.git_
 
 列出目前自己本機的所有branch  
 
-_git branch    _    
+_git branch_    
 
 ***            
 
@@ -48,4 +48,4 @@ _git pull_
 
 查看遠端的所有更新  
 
-_git fetch _          
+_git fetch_          
